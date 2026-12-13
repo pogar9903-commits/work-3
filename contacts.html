@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти</title>
+    <link rel="shortcut icon" href="./image/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="wrapper">
+            <div class="header__wrapper">
+                <div class="wrapper__logo">
+                    <a href="./index.html" class="wrapper__logo-link">
+                        <img src="./image/logo.png" alt="logo" width="64" height="64" class="wrapper__logo-pic">
+                    </a>
+                </div>
+
+                <nav class="header__nav">
+                    <ul class="header__list-menu">
+                        <li class="header__item">
+                            <a href="./index.html" class="header__link">Головна</a>
+                        </li>
+                        <li class="header__item">
+                            <a href="./news.html" class="header__link">Новини</a>
+                        </li>
+                        <li class="header__item">
+                            <a href="./education.html" class="header__link">Навчання</a>
+                        </li>
+                        <li class="header__item">
+                            <a href="./contacts.html" class="header__link active">Контакти</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <h1>Зворотний зв'язок</h1>
+        <p>Заповніть форму нижче, щоб надіслати повідомлення на кафедру.</p>
+
+        <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+                <label for="name">Ім'я</label>
+                <input type="text" id="name" name="name" placeholder="Ваше ім'я" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Ваш email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="topic">Тема звернення</label>
+                <select id="topic" name="topic">
+                    <option value="study">Питання щодо навчання</option>
+                    <option value="schedule">Розклад занять</option>
+                    <option value="other">Інше</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" placeholder="Ваше повідомлення" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="agree" required>
+                    Погоджуюсь на обробку даних
+                </label>
+            </div>
+
+            <button type="submit" class="btn-submit">Надіслати</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="wrapper footer__wrapper">
+            <img src="./image/logo.png" alt="logo" width="44" height="44" class="wrapper__logo-pic">
+            <p>Математичний факультет ЗНУ, 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
